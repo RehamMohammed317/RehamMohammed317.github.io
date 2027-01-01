@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KHOYOUT Retail Analytics | Reham Mohammed</title>
+<meta name="description" content="KHOYOUT Retail Analytics dashboards">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a class="logo" href="index.html">REHAM<em>.</em></a><div><a href="index.html#projects">Work</a><a href="index.html#skills">Stack</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div></nav>
+<main class="show">
+<p class="kicker">FASHION RETAIL</p><h2>KHOYOUT Retail Analytics</h2><p class="lead">BI for a fashion retailer selling in stores and online: messy source tables cleaned, validated and reconciled to answer questions on sales, returns, stock, suppliers and campaigns.</p><div class="flow"><b>Excel</b><i></i><b>Power Query</b><i></i><b>Python</b><i></i><b>SQL Server</b><i></i><b>Power BI</b></div>
+<div class="links"><a href="index.html#projects">← All projects</a><a href="https://github.com/RehamMohammed317/KHOYOUT-Retail-Analytics" target="_blank" rel="noopener">Code ↗</a></div>
+<div class="tabs" id="tabs"></div>
+<figure><a id="full" target="_blank" rel="noopener"><img id="img" alt=""></a><figcaption><button id="prev">← Previous</button><span id="name"></span><button id="next">Next →</button></figcaption></figure>
+<p class="hint">Use the arrow keys to move between pages. Click a dashboard to open it full size.</p>
+</main>
+<footer>© 2027 Reham Mohammed</footer>
+<script>
+const slides = [["Executive Overview", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Executive%20Overview.png"], ["Sales Performance", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Sales%20Performance.png"], ["Product & Collection", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Product%20%26%20Collection.png"], ["Store & Channel", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/STORE%20%26%20CHANNEL.png"], ["Customers", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Customers.png"], ["Digital Funnel", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Digital%20Funnel.png"], ["Returns & Refunds", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Returns%20%26%20Refunds.png"], ["Inventory Health", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Inventory%20Health.png"], ["Employees", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Employees.png"], ["Campaigns", "https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Campaigns.png"]];
+let i = 0;
+const $ = id => document.getElementById(id);
+const tabs = slides.map((s, n) => { const b = document.createElement('button'); b.textContent = s[0]; b.onclick = () => go(n); $('tabs').appendChild(b); return b; });
+function go(n) {
+  i = (n + slides.length) % slides.length;
+  const [name, src] = slides[i];
+  $('img').src = src; $('img').alt = name; $('full').href = src;
+  $('name').textContent = name + '  ·  ' + (i + 1) + ' / ' + slides.length;
+  tabs.forEach((b, k) => b.classList.toggle('on', k === i));
+}
+$('prev').onclick = () => go(i - 1); $('next').onclick = () => go(i + 1);
+document.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(i - 1); if (e.key === 'ArrowRight') go(i + 1); });
+go(0);
+</script>
+</body>
+</html>
