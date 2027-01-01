@@ -3,330 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reham Mohammed | Data Portfolio</title>
-<meta name="description" content="Reham Mohammed's Data Analytics, Business Intelligence, and Data Engineering portfolio.">
-<style>
-:root {
-  --bg: #FAF7F2;
-  --burgundy: #5B1F2B;
-  --gold: #B08D57;
-  --text: #292522;
-  --muted: #817970;
-  --white: #FFFFFF;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Segoe UI', sans-serif;
-  line-height: 1.7;
-}
-a { text-decoration: none; color: inherit; }
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 22px 8%;
-  border-bottom: 1px solid #e8dfd5;
-  background: var(--bg);
-}
-.logo { font-weight: 800; color: var(--burgundy); font-size: 20px; }
-.nav-links { display: flex; gap: 28px; font-size: 14px; }
-.nav-links a:hover { color: var(--gold); }
-.hero {
-  padding: 110px 10% 100px;
-  display: grid;
-  grid-template-columns: 1.4fr 0.6fr;
-  align-items: center;
-  gap: 50px;
-}
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 3px;
-  font-size: 12px;
-  font-weight: 700;
-}
-h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(42px, 6vw, 70px);
-  line-height: 1.15;
-  margin: 22px 0;
-  color: var(--burgundy);
-}
-.hero p { max-width: 570px; color: var(--muted); font-size: 17px; }
-.hero-card {
-  background: var(--burgundy);
-  color: white;
-  padding: 38px 30px;
-  border-radius: 4px;
-  box-shadow: 12px 12px 0 var(--gold);
-}
-.hero-card .number {
-  font-family: Georgia, serif;
-  font-size: 45px;
-  color: #e3c99e;
-}
-.hero-card p { color: #eee1dc; font-size: 14px; }
-.buttons { display: flex; gap: 14px; margin-top: 32px; flex-wrap: wrap; }
-.btn {
-  display: inline-block;
-  padding: 12px 23px;
-  background: var(--burgundy);
-  color: white;
-  font-size: 13px;
-  border: 1px solid var(--burgundy);
-  transition: .2s;
-}
-.btn:hover { background: #783443; }
-.btn-outline { background: transparent; color: var(--burgundy); }
-section { padding: 75px 10%; }
-.section-label { color: var(--gold); font-size: 12px; letter-spacing: 3px; font-weight: 700; }
-h2 {
-  font-family: Georgia, serif;
-  color: var(--burgundy);
-  font-size: 38px;
-  margin: 10px 0 15px;
-}
-.section-intro { color: var(--muted); max-width: 650px; margin-bottom: 38px; }
-.projects { background: #F1EBE3; }
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-}
-.project {
-  background: white;
-  padding: 30px;
-  border: 1px solid #e9e0d7;
-  transition: .25s;
-  display: flex;
-  flex-direction: column;
-  min-height: 310px;
-}
-.project:hover { transform: translateY(-5px); box-shadow: 0 12px 30px #5b1f2b12; }
-.project-number { color: var(--gold); font-size: 12px; letter-spacing: 2px; }
-.project h3 { color: var(--burgundy); font-family: Georgia, serif; font-size: 25px; margin: 12px 0; line-height: 1.3; }
-.project p { color: var(--muted); font-size: 14px; }
-.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0; }
-.tags span {
-  background: #F5F0E9;
-  padding: 5px 10px;
-  color: var(--burgundy);
-  font-size: 11px;
-}
-.project-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; }
-.project-link { color: var(--burgundy); font-size: 13px; font-weight: 700; }
-.project-link:hover { color: var(--gold); }
-.project-link.secondary { color: var(--muted); font-size: 12px; }
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 15px;
-  margin-top: 35px;
-}
-.skill {
-  background: white;
-  padding: 22px 15px;
-  text-align: center;
-  border-bottom: 3px solid var(--gold);
-  font-weight: 600;
-  font-size: 14px;
-}
-.about-box {
-  border-left: 3px solid var(--gold);
-  padding: 10px 25px;
-  color: var(--muted);
-  max-width: 750px;
-}
-.contact { background: var(--burgundy); color: white; text-align: center; }
-.contact h2 { color: white; }
-.contact p { color: #e6d9d5; margin-bottom: 25px; }
-.contact .btn { background: var(--gold); border-color: var(--gold); color: #2b211b; }
-footer {
-  text-align: center;
-  padding: 22px;
-  font-size: 12px;
-  color: var(--muted);
-}
-@media(max-width:750px) {
-  .hero { grid-template-columns: 1fr; padding-top: 65px; }
-  .project-grid { grid-template-columns: 1fr; }
-  .skills-grid { grid-template-columns: repeat(2,1fr); }
-  .nav-links { gap: 12px; font-size: 11px; }
-  nav { padding: 18px 5%; }
-  section { padding: 60px 7%; }
-}
-@media(max-width:430px) {
-  .nav-links { gap: 8px; font-size: 10px; }
-  .project { padding: 24px; }
-  h2 { font-size: 32px; }
-}
-</style>
+<title>Reham Mohammed | Data Engineering &amp; BI</title>
+<meta name="description" content="Reham Mohammed's data engineering and business intelligence portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav>
-  <div class="logo">REHAM.</div>
-  <div class="nav-links">
-    <a href="#home">Home</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
-
-<header class="hero" id="home">
-  <div>
-    <div class="eyebrow">DATA ANALYTICS & BUSINESS INTELLIGENCE</div>
-    <h1>Turning Data<br>Into Decisions.</h1>
-    <p>
-      Hi, I'm Reham Mohammed, a Data Analyst with a passion
-      for transforming raw data into meaningful insights
-      and interactive business intelligence solutions.
-    </p>
-    <div class="buttons">
-      <a class="btn" href="#projects">Explore My Work</a>
-      <a class="btn btn-outline" href="#contact">Get In Touch</a>
-    </div>
-  </div>
-  <div class="hero-card">
-    <div class="number">02</div>
-    <h3>Data. Insights. Impact.</h3>
-    <p>Exploring business problems, analyzing data, and building solutions that support smarter decisions.</p>
-  </div>
+<nav><a class="logo" href="index.html">REHAM<em>.</em></a><div><a href="index.html#projects">Work</a><a href="index.html#skills">Stack</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div></nav>
+<header class="hero">
+<p class="kicker">DATA ENGINEERING &amp; BUSINESS INTELLIGENCE</p>
+<h1>Raw data in.<br><span>Decisions out.</span></h1>
+<p class="lead">I'm Reham Mohammed. I build pipelines and warehouses, then turn them into Power BI dashboards that answer real business questions.</p>
+<div class="buttons"><a class="btn" href="#projects">See my work</a><a class="btn ghost" href="https://github.com/RehamMohammed317" target="_blank" rel="noopener">GitHub ↗</a><a class="btn ghost" href="https://www.linkedin.com/in/reham-darwish/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+<svg class="pipe" viewBox="0 0 560 120" role="img" aria-label="Data flowing from sources through bronze, silver and gold layers to insight"><path id="line" d="M40 55H520"/><circle class="dot" r="3.5"><animateMotion dur="4s" begin="0.0s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle><circle class="dot" r="3.5"><animateMotion dur="4s" begin="0.5s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle><circle class="dot" r="3.5"><animateMotion dur="4s" begin="1.0s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle><circle class="dot" r="3.5"><animateMotion dur="4s" begin="1.5s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle><circle class="dot" r="3.5"><animateMotion dur="4s" begin="2.0s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle><circle class="dot" r="3.5"><animateMotion dur="4s" begin="2.5s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle><circle class="dot" r="3.5"><animateMotion dur="4s" begin="3.0s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle><circle class="dot" r="3.5"><animateMotion dur="4s" begin="3.5s" repeatCount="indefinite"><mpath href="#line"/></animateMotion></circle><g><rect x="20" y="34" width="42" height="42" rx="10" stroke="#c9bfc4"/><circle cx="41" cy="55" r="6" fill="#c9bfc4"/><text x="41" y="100">SOURCES</text></g><g><rect x="140" y="34" width="42" height="42" rx="10" stroke="#c98b5f"/><circle cx="161" cy="55" r="6" fill="#c98b5f"/><text x="161" y="100">BRONZE</text></g><g><rect x="260" y="34" width="42" height="42" rx="10" stroke="#cfd3da"/><circle cx="281" cy="55" r="6" fill="#cfd3da"/><text x="281" y="100">SILVER</text></g><g><rect x="380" y="34" width="42" height="42" rx="10" stroke="#e6bd6a"/><circle cx="401" cy="55" r="6" fill="#e6bd6a"/><text x="401" y="100">GOLD</text></g><g><rect x="500" y="34" width="42" height="42" rx="10" stroke="#f08ca0"/><circle cx="521" cy="55" r="6" fill="#f08ca0"/><text x="521" y="100">INSIGHT</text></g></svg>
 </header>
-
-<section class="projects" id="projects">
-  <div class="section-label">SELECTED WORK</div>
-  <h2>Featured Projects</h2>
-  <p class="section-intro">
-    Explore interactive business dashboards and discover the key insights behind each project.
-    Each showcase is designed to make the results easy to explore without needing technical knowledge.
-  </p>
-
-  <div class="project-grid">
-    <article class="project">
-      <div class="project-number">PROJECT 01 / E-COMMERCE</div>
-      <h3>Olist E-Commerce Analytics</h3>
-      <p>
-        An end-to-end analysis of a Brazilian e-commerce business, exploring sales performance,
-        customer experience, product trends, delivery operations, payments, and seller marketplace health.
-      </p>
-      <div class="tags">
-        <span>Microsoft Fabric</span>
-        <span>Power BI</span>
-        <span>SQL</span>
-        <span>PySpark</span>
-      </div>
-      <div class="project-actions">
-        <a class="project-link" href="olist.html">EXPLORE DASHBOARDS ↗</a>
-        <a class="project-link secondary" href="https://github.com/RehamMohammed317/Olist-Brazilian-E-Commerce-Microsoft-Fabric" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="project-number">PROJECT 02 / FINANCIAL SERVICES</div>
-      <h3>Financial Transactions Analytics</h3>
-      <p>
-        A financial analytics solution examining transaction activity, customer and card behavior,
-        merchant performance, geographic patterns, fraud risks, and transaction errors.
-      </p>
-      <div class="tags">
-        <span>Power BI</span>
-        <span>SQL Server</span>
-        <span>SSIS</span>
-        <span>SSAS</span>
-      </div>
-      <div class="project-actions">
-        <a class="project-link" href="financial.html">EXPLORE DASHBOARDS ↗</a>
-        <a class="project-link secondary" href="https://github.com/RehamMohammed317/financial-transactions-analytics" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="project-number">PROJECT 03 / TELECOM</div>
-      <h3>Telecom Churn Analytics</h3>
-      <p>
-        Exploring subscriber behavior, usage patterns,
-        and customer churn through data analysis
-        and visualization.
-      </p>
-      <div class="tags">
-        <span>Python</span>
-        <span>SQL</span>
-        <span>Power BI</span>
-        <span>Data Analytics</span>
-      </div>
-      <div class="project-actions">
-        <span class="project-link">PROJECT DETAILS COMING SOON</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="project-number">PROJECT 04 / BUSINESS INTELLIGENCE</div>
-      <h3>Business Performance Analytics</h3>
-      <p>
-        Interactive reporting and business intelligence
-        solutions designed to monitor KPIs and
-        support data-driven decisions.
-      </p>
-      <div class="tags">
-        <span>Power BI</span>
-        <span>DAX</span>
-        <span>Excel</span>
-        <span>SQL</span>
-      </div>
-      <div class="project-actions">
-        <span class="project-link">MORE PROJECTS COMING SOON</span>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="section-label">MY TOOLKIT</div>
-  <h2>Technical Skills</h2>
-  <p class="section-intro">
-    Technologies and tools I use to explore, transform,
-    analyze, and visualize data.
-  </p>
-  <div class="skills-grid">
-    <div class="skill">SQL</div>
-    <div class="skill">Python</div>
-    <div class="skill">Power BI</div>
-    <div class="skill">DAX</div>
-    <div class="skill">Microsoft Fabric</div>
-    <div class="skill">Excel</div>
-    <div class="skill">PySpark</div>
-    <div class="skill">Data Modeling</div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="section-label">A LITTLE ABOUT ME</div>
-  <h2>About Me</h2>
-  <div class="about-box">
-    I am a Computer Science graduate interested in Data Analytics,
-    Business Intelligence, and Data Engineering.
-    I enjoy working with data, discovering patterns,
-    building analytical solutions, and communicating
-    insights that help businesses make better decisions.
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="section-label">LET'S CONNECT</div>
-  <h2>Have a project in mind?</h2>
-  <p>I'm always open to new opportunities and professional connections.</p>
-  <div class="buttons" style="justify-content:center">
-    <a class="btn" href="https://github.com/RehamMohammed317" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-    <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-  </div>
-</section>
-
-<footer>
-  © 2026 Reham Mohammed. All Rights Reserved.
-</footer>
+<div class="stats reveal"><div><strong data-n="13.3" data-s="M">13.3M</strong><small>transactions modeled</small></div><div><strong data-n="100" data-s="K">100K</strong><small>e-commerce orders, approx.</small></div><div><strong data-n="3">3</strong><small>end-to-end projects</small></div><div><strong data-n="25">25</strong><small>dashboards</small></div></div>
+<main id="projects"><p class="kicker">SELECTED WORK</p><h2>Built end to end</h2>
+<article class="case reveal">
+<a class="shot" href="olist.html"><img src="https://raw.githubusercontent.com/RehamMohammed317/Olist-Brazilian-E-Commerce-Microsoft-Fabric/main/Images/Executive%20Overview.png" alt="Olist E-Commerce Analytics executive dashboard" loading="lazy"><span>Open 8 dashboards →</span></a>
+<div><p class="kicker">01 / E-COMMERCE</p><h3>Olist E-Commerce Analytics</h3><p>A data platform on Microsoft Fabric for a Brazilian marketplace: nine raw files cleaned, quality-checked and modeled into a galaxy schema, run by one scheduled pipeline.</p><div class="facts"><div><strong>~100K</strong><small>orders</small></div><div><strong>18</strong><small>PySpark notebooks</small></div><div><strong>30</strong><small>pipeline activities</small></div></div><div class="flow"><b>CSV</b><i></i><b>Bronze</b><i></i><b>Silver</b><i></i><b>Gold</b><i></i><b>Power BI</b></div><div class="tags"><span>Microsoft Fabric</span><span>PySpark</span><span>Delta Lake</span><span>Power BI</span><span>DAX</span></div>
+<div class="links"><a href="olist.html">Explore dashboards →</a><a href="https://github.com/RehamMohammed317/Olist-Brazilian-E-Commerce-Microsoft-Fabric" target="_blank" rel="noopener">Code ↗</a></div></div>
+</article>
+<article class="case reveal">
+<a class="shot" href="financial.html"><img src="https://raw.githubusercontent.com/RehamMohammed317/financial-transactions-analytics/main/images/Executive%20Overview.png" alt="Financial Transactions Analytics executive dashboard" loading="lazy"><span>Open 7 dashboards →</span></a>
+<div><p class="kicker">02 / FINANCIAL SERVICES</p><h3>Financial Transactions Analytics</h3><p>Card transactions from 2010 to 2019, loaded through SSIS into a SQL Server warehouse, modeled in SSAS Tabular and explored for spend, fraud and errors.</p><div class="facts"><div><strong>13.3M</strong><small>transactions</small></div><div><strong>$571.84M</strong><small>net spend</small></div><div><strong>0.15%</strong><small>fraud rate, labeled data</small></div></div><div class="flow"><b>CSV / JSON</b><i></i><b>SSIS</b><i></i><b>Warehouse</b><i></i><b>SSAS</b><i></i><b>Power BI</b></div><div class="tags"><span>SQL Server</span><span>SSIS</span><span>SSAS Tabular</span><span>Power BI</span><span>DAX</span></div>
+<div class="links"><a href="financial.html">Explore dashboards →</a><a href="https://github.com/RehamMohammed317/financial-transactions-analytics" target="_blank" rel="noopener">Code ↗</a></div></div>
+</article>
+<article class="case reveal">
+<a class="shot" href="khoyout.html"><img src="https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Executive%20Overview.png" alt="KHOYOUT Retail Analytics executive dashboard" loading="lazy"><span>Open 10 dashboards →</span></a>
+<div><p class="kicker">03 / FASHION RETAIL</p><h3>KHOYOUT Retail Analytics</h3><p>BI for a fashion retailer selling in stores and online: messy source tables cleaned, validated and reconciled to answer questions on sales, returns, stock, suppliers and campaigns.</p><div class="facts"><div><strong>15</strong><small>source tables</small></div><div><strong>7 + 7</strong><small>fact and dimension tables</small></div><div><strong>10</strong><small>dashboards</small></div></div><div class="flow"><b>Excel</b><i></i><b>Power Query</b><i></i><b>Python</b><i></i><b>SQL Server</b><i></i><b>Power BI</b></div><div class="tags"><span>SQL Server</span><span>Power Query</span><span>Python</span><span>Power BI</span><span>DAX</span></div>
+<div class="links"><a href="khoyout.html">Explore dashboards →</a><a href="https://github.com/RehamMohammed317/KHOYOUT-Retail-Analytics" target="_blank" rel="noopener">Code ↗</a></div></div>
+</article>
+<article class="next reveal"><div><p class="kicker">04 / TELECOM · ITI TEAM PROJECT</p><h3>TelcoVision: Telecom Churn</h3><p>A team project on telecom customer churn. I owned the whole real-time part.</p></div><span>Case study coming soon</span></article>
+</main>
+<section id="skills" class="reveal"><p class="kicker">TOOLKIT</p><h2>My stack</h2><div class="stack">
+<div><h4>Ingest &amp; process</h4><div class="tags"><span>Python</span><span>PySpark</span><span>Kafka</span><span>Spark</span><span>SSIS</span><span>Power Query</span></div></div><div><h4>Store &amp; model</h4><div class="tags"><span>SQL</span><span>SQL Server</span><span>Microsoft Fabric</span><span>Data Warehousing</span><span>Data Modeling</span><span>SSAS Tabular</span></div></div><div><h4>Analyze &amp; show</h4><div class="tags"><span>Power BI</span><span>DAX</span><span>Excel</span></div></div></div></section>
+<section id="about" class="reveal"><p class="kicker">ABOUT</p><h2>From CS &amp; AI to data engineering</h2><div class="about">
+<div><strong>2025</strong><p>BSc Computer Science (Artificial Intelligence), Thebes Academy. Graduation project: Arabic Sign Language Recognition with LSTM and MediaPipe (A+).</p></div>
+<div><strong>ITI</strong><p>Completed the Data Engineering Track and led a four-member project team.</p></div></div></section>
+<section id="contact" class="contact reveal"><h2>Let's build something with data.</h2><p>Open to data engineering opportunities.</p><div class="buttons"><a class="btn" href="https://www.linkedin.com/in/reham-darwish/" target="_blank" rel="noopener">Message me on LinkedIn ↗</a><a class="btn ghost" href="https://github.com/RehamMohammed317" target="_blank" rel="noopener">GitHub ↗</a></div></section>
+<footer>© 2027 Reham Mohammed</footer>
+<script>
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (calm) document.querySelectorAll('svg.pipe').forEach(s => s.pauseAnimations());
+if (!calm && 'IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target); e.target.classList.remove('hide');
+    e.target.querySelectorAll('[data-n]').forEach(el => {
+      const end = +el.dataset.n, dec = end % 1 ? 1 : 0, t0 = performance.now();
+      const step = t => { const k = Math.min(1, (t - t0) / 1200); el.textContent = (end * k).toFixed(dec) + (el.dataset.s || ''); if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    });
+  }), {threshold: .12});
+  document.querySelectorAll('.reveal').forEach(el => { el.classList.add('hide'); io.observe(el); });
+}
+</script>
 </body>
 </html>
