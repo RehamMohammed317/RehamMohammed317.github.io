@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ريهام محمد | تقارير مبيعات ومخزون لمحلات الملابس</title>
+<meta name="description" content="اعرف إيه اللي بيتباع، وإيه اللي راكد، وإيه اللي بيرجع، في تقرير واحد واضح.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#6b1f36;--gold:#b98a3e;--bg:#fbf7f3;--text:#2b2226;--muted:#6f6368}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.9 Cairo,Tahoma,sans-serif;background:var(--bg);color:var(--text)}
+header{text-align:center;padding:56px 20px;background:var(--wine);color:#fff}
+header small{color:#f0d9ac;font-weight:700}
+h1{font-size:clamp(28px,6vw,46px);line-height:1.5;margin:10px auto 14px;max-width:760px}
+header p{max-width:600px;margin:auto;color:#f3e4e8}
+.btn{display:inline-block;margin-top:26px;padding:13px 30px;border-radius:99px;background:#1f8f4e;color:#fff;font-weight:800;text-decoration:none}
+section{max-width:900px;margin:auto;padding:46px 20px 0}
+h2{color:var(--wine);font-size:26px;margin-bottom:18px}
+.card{background:#fff;border:1px solid #eadfd8;border-radius:16px;padding:18px;margin-bottom:20px}
+.card h3{color:var(--wine);font-size:20px}
+.card p{color:var(--muted);margin-bottom:12px}
+.card img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid #eee}
+.note{font-size:14px;color:var(--muted);background:#f3ece4;border-radius:10px;padding:10px 14px;margin-bottom:20px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.steps .card b{display:block;color:var(--gold);font-size:28px}
+.end{text-align:center;padding-bottom:50px}
+footer{text-align:center;padding:22px;font-size:13px;color:var(--muted);border-top:1px solid #eadfd8}
+@media(max-width:650px){.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <small>لأصحاب محلات الملابس</small>
+  <h1>اعرف إيه اللي بيتباع، وإيه اللي راكد، وإيه اللي بيرجع</h1>
+  <p>أنا ريهام محمد، بشتغل في تحليل البيانات. بحوّل شيتات المبيعات والمخزن لتقرير واحد واضح يساعدك تقرر تشتري إيه وتعمل خصم على إيه.</p>
+  <a class="btn wa" target="_blank" rel="noopener">كلمني على واتساب</a>
+</header>
+
+<section>
+  <h2>التقرير بيجاوب على إيه؟</h2>
+  <p class="note">الصور دي من مشروع تجريبي عملته لبراند ملابس اسمه KHOYOUT، مش أرقام عميل حقيقي. التقرير بتاعك بيتعمل على بياناتك إنت.</p>
+
+  <div class="card">
+    <h3>المبيعات: بتبيع كام، وإمتى؟</h3>
+    <p>أقوى الشهور وأيام الأسبوع، ومتوسط الفاتورة، ونسبة الخصم على كل قسم.</p>
+    <a href="https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Sales%20Performance.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Sales%20Performance.png" alt="مثال لتقرير المبيعات" loading="lazy"></a><p>دوس على الصورة عشان تكبرها.</p>
+  </div>
+  <div class="card">
+    <h3>المخزن: إيه الراكد وإيه اللي قرب يخلص؟</h3>
+    <p>الموديلات اللي حركتها بطيئة، والأصناف اللي محتاجة تتطلب تاني، والمخزون في كل فرع.</p>
+    <a href="https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Inventory%20Health.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Inventory%20Health.png" alt="مثال لتقرير المخزون" loading="lazy"></a><p>دوس على الصورة عشان تكبرها.</p>
+  </div>
+  <div class="card">
+    <h3>المرتجعات: إيه اللي بيرجع، وليه؟</h3>
+    <p>أسباب الترجيع (زي المقاس الغلط)، والأقسام والموديلات الأكتر رجوعًا.</p>
+    <a href="https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Returns%20%26%20Refunds.png" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/RehamMohammed317/KHOYOUT-Retail-Analytics/main/Images/Returns%20%26%20Refunds.png" alt="مثال لتقرير المرتجعات" loading="lazy"></a><p>دوس على الصورة عشان تكبرها.</p>
+  </div>
+</section>
+
+<section>
+  <h2>هنشتغل إزاي؟</h2>
+  <div class="steps">
+    <div class="card"><b>١</b>تبعتلي شيت المبيعات والمخزن، أو ملف من برنامج الكاشير. من غير أسماء أو أرقام العملاء.</div>
+    <div class="card"><b>٢</b>نتفق على أهم الأسئلة اللي محتاج إجابتها.</div>
+    <div class="card"><b>٣</b>أنضف البيانات وأعملك التقرير وأشرحهولك.</div>
+  </div>
+</section>
+
+<section class="end">
+  <h2>ابدأ بتقرير صغير للمبيعات والمخزن</h2>
+  <p>ابعتلي وقولي بتسجل مبيعاتك إزاي دلوقتي.</p>
+  <a class="btn wa" target="_blank" rel="noopener">كلمني على واتساب</a>
+</section>
+<footer>ريهام محمد · تحليل بيانات وتقارير Power BI</footer>
+
+<script>
+// اكتبي رقمك هنا بالصيغة الدولية من غير + ، مثال: 2010XXXXXXXX
+const WHATSAPP = "201094159536";
+document.querySelectorAll('.wa').forEach(a => {
+  if (WHATSAPP) {
+    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent("أهلا ريهام، عايز أعرف أكتر عن تقرير المبيعات والمخزن لمحلي.");
+  } else {
+    a.href = "https://www.linkedin.com/in/reham-darwish/";
+    a.textContent = "كلمني على LinkedIn";
+  }
+});
+</script>
+</body>
+</html>
